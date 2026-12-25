@@ -1,1332 +1,1332 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "appTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Guitar Tuner"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "appTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guitar Tuner"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afinador de guitarra"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afinador de guitarra"
           }
         }
       }
     },
-    "autoMode": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Auto"
+    "autoMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auto"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Automático"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automático"
           }
         }
       }
     },
-    "autoModeDescription": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Detects the pitch of your guitar through the microphone"
+    "autoModeDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detects the pitch of your guitar through the microphone"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Detecta la afinación de tu guitarra con el micrófono"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detecta la afinación de tu guitarra con el micrófono"
           }
         }
       }
     },
-    "biometricLockBody": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Authenticate to continue."
+    "biometricLockBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Authenticate to continue."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Autentícate para continuar."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autentícate para continuar."
           }
         }
       }
     },
-    "biometricLockTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Guitar Tuner is locked"
+    "biometricLockTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guitar Tuner is locked"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El afinador está bloqueado"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El afinador está bloqueado"
           }
         }
       }
     },
-    "biometricLockUnlockButton": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Unlock"
+    "biometricLockUnlockButton" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlock"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Desbloquear"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desbloquear"
           }
         }
       }
     },
-    "hz": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ Hz"
+    "hz" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ Hz"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ Hz"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ Hz"
           }
         }
       }
     },
-    "inTune": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "In tune"
+    "inTune" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In tune"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afinada"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afinada"
           }
         }
       }
     },
-    "manualMode": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Manual"
+    "manualMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Manual"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual"
           }
         }
       }
     },
-    "manualModeDescription": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Play a reference tone for each string"
+    "manualModeDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play a reference tone for each string"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Reproduce un tono de referencia para cada cuerda"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reproduce un tono de referencia para cada cuerda"
           }
         }
       }
     },
-    "microphoneAccessRequired": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Microphone access is required to tune your guitar. Enable it in your device settings."
+    "microphoneAccessRequired" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Microphone access is required to tune your guitar. Enable it in your device settings."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Se necesita acceso al micrófono para afinar tu guitarra. Actívalo en los ajustes del dispositivo."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se necesita acceso al micrófono para afinar tu guitarra. Actívalo en los ajustes del dispositivo."
           }
         }
       }
     },
-    "openSettingsButton": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Open Settings"
+    "openSettingsButton" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Settings"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Abrir Ajustes"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir Ajustes"
           }
         }
       }
     },
-    "playANote": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Play a note on your guitar"
+    "playANote" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play a note on your guitar"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toca una nota en tu guitarra"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toca una nota en tu guitarra"
           }
         }
       }
     },
-    "settings": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Settings"
+    "settings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Configuración"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuración"
           }
         }
       }
     },
-    "settingsAboutApp": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "About"
+    "settingsAboutApp" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Acerca de"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acerca de"
           }
         }
       }
     },
-    "settingsAboutBulletAuto": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Auto mode listens through the microphone and shows the note, its frequency, and how many cents you are off."
+    "settingsAboutBulletAuto" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auto mode listens through the microphone and shows the note, its frequency, and how many cents you are off."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El modo automático escucha con el micrófono y muestra la nota, su frecuencia y cuántos cents te desvías."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El modo automático escucha con el micrófono y muestra la nota, su frecuencia y cuántos cents te desvías."
           }
         }
       }
     },
-    "settingsAboutBulletManual": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Manual mode plays a reference tone for each string so you can tune by ear."
+    "settingsAboutBulletManual" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual mode plays a reference tone for each string so you can tune by ear."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El modo manual reproduce un tono de referencia para cada cuerda, para afinar de oído."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El modo manual reproduce un tono de referencia para cada cuerda, para afinar de oído."
           }
         }
       }
     },
-    "settingsAboutBulletStrings": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Standard tuning (E A D G B E) with the nearest string highlighted as you play."
+    "settingsAboutBulletStrings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard tuning (E A D G B E) with the nearest string highlighted as you play."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afinación estándar (E A D G B E), con la cuerda más cercana resaltada mientras tocas."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afinación estándar (E A D G B E), con la cuerda más cercana resaltada mientras tocas."
           }
         }
       }
     },
-    "settingsAboutDataBody": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Audio is analyzed on this device in real time and is never recorded, saved, or uploaded. Preferences are stored only on this device, and there are no accounts."
+    "settingsAboutDataBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio is analyzed on this device in real time and is never recorded, saved, or uploaded. Preferences are stored only on this device, and there are no accounts."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El audio se analiza en este dispositivo en tiempo real y nunca se graba, guarda ni sube. Las preferencias se guardan solo en este dispositivo y no hay cuentas."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El audio se analiza en este dispositivo en tiempo real y nunca se graba, guarda ni sube. Las preferencias se guardan solo en este dispositivo y no hay cuentas."
           }
         }
       }
     },
-    "settingsAboutDataHeading": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Your data"
+    "settingsAboutDataHeading" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your data"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tus datos"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tus datos"
           }
         }
       }
     },
-    "settingsAboutDeveloperGithub": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitHub"
+    "settingsAboutDeveloperGithub" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "GitHub"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub"
           }
         }
       }
     },
-    "settingsAboutDeveloperHeading": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Developer"
+    "settingsAboutDeveloperHeading" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Developer"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Desarrollador"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desarrollador"
           }
         }
       }
     },
-    "settingsAboutDeveloperLinkedin": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LinkedIn"
+    "settingsAboutDeveloperLinkedin" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LinkedIn"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "LinkedIn"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LinkedIn"
           }
         }
       }
     },
-    "settingsAboutDeveloperWebsite": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Website"
+    "settingsAboutDeveloperWebsite" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Website"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sitio web"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sitio web"
           }
         }
       }
     },
-    "settingsAboutDeveloperYoutube": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube"
+    "settingsAboutDeveloperYoutube" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube"
           }
         }
       }
     },
-    "settingsAboutFeaturesHeading": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "What you can do"
+    "settingsAboutFeaturesHeading" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What you can do"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Qué puedes hacer"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qué puedes hacer"
           }
         }
       }
     },
-    "settingsAboutSection": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "About"
+    "settingsAboutSection" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Acerca de"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acerca de"
           }
         }
       }
     },
-    "settingsAboutTagline": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A simple microphone tuner for guitar, with reference tones for every string."
+    "settingsAboutTagline" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple microphone tuner for guitar, with reference tones for every string."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Un afinador sencillo con micrófono para guitarra, con tonos de referencia para cada cuerda."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un afinador sencillo con micrófono para guitarra, con tonos de referencia para cada cuerda."
           }
         }
       }
     },
-    "settingsAboutVersionLabel": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Version"
+    "settingsAboutVersionLabel" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Versión"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versión"
           }
         }
       }
     },
-    "settingsAppearance": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Appearance"
+    "settingsAppearance" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appearance"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Apariencia"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apariencia"
           }
         }
       }
     },
-    "settingsBiometricAuthReason": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enable biometric unlock for Guitar Tuner"
+    "settingsBiometricAuthReason" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enable biometric unlock for Guitar Tuner"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Activar desbloqueo biométrico para el afinador"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activar desbloqueo biométrico para el afinador"
           }
         }
       }
     },
-    "settingsBiometricResumeReason": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Unlock Guitar Tuner"
+    "settingsBiometricResumeReason" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlock Guitar Tuner"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Desbloquear el afinador"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desbloquear el afinador"
           }
         }
       }
     },
-    "settingsBiometricUnavailable": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Biometric unlock is not available on this device."
+    "settingsBiometricUnavailable" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biometric unlock is not available on this device."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El desbloqueo biométrico no está disponible en este dispositivo."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El desbloqueo biométrico no está disponible en este dispositivo."
           }
         }
       }
     },
-    "settingsBiometricUnlockSubtitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Require authentication when returning to the app."
+    "settingsBiometricUnlockSubtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Require authentication when returning to the app."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Requerir autenticación al volver a la aplicación."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Requerir autenticación al volver a la aplicación."
           }
         }
       }
     },
-    "settingsBiometricUnlockTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Face ID & fingerprint"
+    "settingsBiometricUnlockTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face ID & fingerprint"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Face ID y huella dactilar"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face ID y huella dactilar"
           }
         }
       }
     },
-    "settingsLanguage": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Language"
+    "settingsLanguage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Language"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Idioma"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idioma"
           }
         }
       }
     },
-    "settingsLanguageEnglish": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "English"
+    "settingsLanguageEnglish" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "English"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Inglés"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inglés"
           }
         }
       }
     },
-    "settingsLanguageSpanish": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Spanish"
+    "settingsLanguageSpanish" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spanish"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Español"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Español"
           }
         }
       }
     },
-    "settingsLanguageSystem": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "System default"
+    "settingsLanguageSystem" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System default"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Predeterminado del sistema"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Predeterminado del sistema"
           }
         }
       }
     },
-    "settingsPrivacyAnalyticsBody": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The app does not include third-party analytics, tracking, or advertising software."
+    "settingsPrivacyAnalyticsBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app does not include third-party analytics, tracking, or advertising software."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La app no incluye software de análisis, seguimiento ni publicidad de terceros."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La app no incluye software de análisis, seguimiento ni publicidad de terceros."
           }
         }
       }
     },
-    "settingsPrivacyAnalyticsTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No analytics or advertising"
+    "settingsPrivacyAnalyticsTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No analytics or advertising"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sin análisis ni publicidad"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin análisis ni publicidad"
           }
         }
       }
     },
-    "settingsPrivacyDataBody": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Guitar Tuner has no accounts and no sign-in. You never enter an email or password, and the app does not collect personal information."
+    "settingsPrivacyDataBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guitar Tuner has no accounts and no sign-in. You never enter an email or password, and the app does not collect personal information."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El afinador no tiene cuentas ni inicio de sesión. Nunca introduces un correo ni una contraseña, y la app no recopila información personal."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El afinador no tiene cuentas ni inicio de sesión. Nunca introduces un correo ni una contraseña, y la app no recopila información personal."
           }
         }
       }
     },
-    "settingsPrivacyDataTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No account needed"
+    "settingsPrivacyDataTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No account needed"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sin cuenta"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin cuenta"
           }
         }
       }
     },
-    "settingsPrivacyInfraBody": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The microphone is used only to detect the pitch of the instrument you are tuning. Audio is analyzed on this device in real time and is never recorded, saved, or transmitted. Preferences (theme, language and biometric unlock) are stored only on this device and are deleted when you uninstall the app."
+    "settingsPrivacyInfraBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The microphone is used only to detect the pitch of the instrument you are tuning. Audio is analyzed on this device in real time and is never recorded, saved, or transmitted. Preferences (theme, language and biometric unlock) are stored only on this device and are deleted when you uninstall the app."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El micrófono se usa solo para detectar la afinación del instrumento. El audio se analiza en este dispositivo en tiempo real y nunca se graba, guarda ni transmite. Las preferencias (tema, idioma y desbloqueo biométrico) se guardan solo en este dispositivo y se borran al desinstalar la app."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El micrófono se usa solo para detectar la afinación del instrumento. El audio se analiza en este dispositivo en tiempo real y nunca se graba, guarda ni transmite. Las preferencias (tema, idioma y desbloqueo biométrico) se guardan solo en este dispositivo y se borran al desinstalar la app."
           }
         }
       }
     },
-    "settingsPrivacyInfraTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "What we store"
+    "settingsPrivacyInfraTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What we store"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Qué guardamos"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qué guardamos"
           }
         }
       }
     },
-    "settingsPrivacyNoticeBody": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "This privacy policy may be updated from time to time. Continued use of the app after changes means you accept the updated policy."
+    "settingsPrivacyNoticeBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This privacy policy may be updated from time to time. Continued use of the app after changes means you accept the updated policy."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esta política de privacidad puede actualizarse periódicamente. El uso continuado de la app después de esos cambios implica la aceptación de la política actualizada."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esta política de privacidad puede actualizarse periódicamente. El uso continuado de la app después de esos cambios implica la aceptación de la política actualizada."
           }
         }
       }
     },
-    "settingsPrivacyNoticeTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Changes to this policy"
+    "settingsPrivacyNoticeTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changes to this policy"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cambios a esta política"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambios a esta política"
           }
         }
       }
     },
-    "settingsPrivacyPermissionsBody": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Guitar Tuner asks for microphone access for auto mode and, optionally, biometrics to lock the app. Manual mode works without the microphone."
+    "settingsPrivacyPermissionsBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guitar Tuner asks for microphone access for auto mode and, optionally, biometrics to lock the app. Manual mode works without the microphone."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El afinador pide acceso al micrófono para el modo automático y, de forma opcional, biometría para bloquear la app. El modo manual funciona sin micrófono."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El afinador pide acceso al micrófono para el modo automático y, de forma opcional, biometría para bloquear la app. El modo manual funciona sin micrófono."
           }
         }
       }
     },
-    "settingsPrivacyPermissionsTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Permissions"
+    "settingsPrivacyPermissionsTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permissions"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Permisos"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permisos"
           }
         }
       }
     },
-    "settingsPrivacyPolicy": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Privacy policy"
+    "settingsPrivacyPolicy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy policy"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Política de privacidad"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Política de privacidad"
           }
         }
       }
     },
-    "settingsPrivacySharingBody": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "We do not sell or share your personal information. All app data stays on your device."
+    "settingsPrivacySharingBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "We do not sell or share your personal information. All app data stays on your device."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No vendemos ni compartimos tu información personal. Todos los datos de la app se quedan en tu dispositivo."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No vendemos ni compartimos tu información personal. Todos los datos de la app se quedan en tu dispositivo."
           }
         }
       }
     },
-    "settingsPrivacySharingTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Data sharing"
+    "settingsPrivacySharingTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data sharing"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Compartir datos"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compartir datos"
           }
         }
       }
     },
-    "settingsPrivacyTagline": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "How Guitar Tuner handles your information."
+    "settingsPrivacyTagline" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How Guitar Tuner handles your information."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cómo el afinador maneja tu información."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cómo el afinador maneja tu información."
           }
         }
       }
     },
-    "settingsRateApp": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rate on the App Store"
+    "settingsRateApp" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rate on the App Store"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Valorar en la App Store"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valorar en la App Store"
           }
         }
       }
     },
-    "settingsSecuritySection": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Security"
+    "settingsSecuritySection" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Security"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Seguridad"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seguridad"
           }
         }
       }
     },
-    "settingsTermsAcceptanceBody": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "These terms govern your use of Guitar Tuner (the \"app\"). By downloading, installing, or using the app, you agree to be bound by these terms. If you do not agree, do not use the app."
+    "settingsTermsAcceptanceBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "These terms govern your use of Guitar Tuner (the \"app\"). By downloading, installing, or using the app, you agree to be bound by these terms. If you do not agree, do not use the app."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Estos términos rigen el uso de Afinador de guitarra (la \"app\"). Al descargar, instalar o usar la app, aceptas quedar sujeto a estos términos. Si no estás de acuerdo, no uses la app."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estos términos rigen el uso de Afinador de guitarra (la \"app\"). Al descargar, instalar o usar la app, aceptas quedar sujeto a estos términos. Si no estás de acuerdo, no uses la app."
           }
         }
       }
     },
-    "settingsTermsAcceptanceTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Acceptance"
+    "settingsTermsAcceptanceTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acceptance"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aceptación"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aceptación"
           }
         }
       }
     },
-    "settingsTermsAccountBody": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "You can use every feature without creating an account. Preferences stay on this device; if you uninstall the app or clear its data, they cannot be recovered."
+    "settingsTermsAccountBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You can use every feature without creating an account. Preferences stay on this device; if you uninstall the app or clear its data, they cannot be recovered."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Puedes usar todas las funciones sin crear una cuenta. Las preferencias se quedan en este dispositivo; si desinstalas la app o borras sus datos, no se pueden recuperar."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Puedes usar todas las funciones sin crear una cuenta. Las preferencias se quedan en este dispositivo; si desinstalas la app o borras sus datos, no se pueden recuperar."
           }
         }
       }
     },
-    "settingsTermsAccountTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No account"
+    "settingsTermsAccountTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No account"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sin cuenta"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin cuenta"
           }
         }
       }
     },
-    "settingsTermsDisclaimerBody": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pitch detection depends on your device's microphone and the surrounding noise. The app is a practice aid and does not guarantee a perfectly tuned instrument."
+    "settingsTermsDisclaimerBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pitch detection depends on your device's microphone and the surrounding noise. The app is a practice aid and does not guarantee a perfectly tuned instrument."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La detección depende del micrófono del dispositivo y del ruido ambiente. La app es una ayuda para practicar y no garantiza una afinación perfecta."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La detección depende del micrófono del dispositivo y del ruido ambiente. La app es una ayuda para practicar y no garantiza una afinación perfecta."
           }
         }
       }
     },
-    "settingsTermsDisclaimerTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Accuracy"
+    "settingsTermsDisclaimerTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accuracy"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Precisión"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Precisión"
           }
         }
       }
     },
-    "settingsTermsIpBody": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "All content, design, and code in the app are owned by the developer unless otherwise noted, and may not be copied, modified, or redistributed without permission."
+    "settingsTermsIpBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All content, design, and code in the app are owned by the developer unless otherwise noted, and may not be copied, modified, or redistributed without permission."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Todo el contenido, diseño y código de la app son propiedad del desarrollador salvo que se indique lo contrario, y no pueden copiarse, modificarse ni redistribuirse sin permiso."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todo el contenido, diseño y código de la app son propiedad del desarrollador salvo que se indique lo contrario, y no pueden copiarse, modificarse ni redistribuirse sin permiso."
           }
         }
       }
     },
-    "settingsTermsIpTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Intellectual property"
+    "settingsTermsIpTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intellectual property"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Propiedad intelectual"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Propiedad intelectual"
           }
         }
       }
     },
-    "settingsTermsLiabilityBody": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The app is provided \"as is\" and \"as available,\" without warranties of any kind, express or implied. To the fullest extent permitted by law, the developer shall not be liable for any indirect, incidental, or consequential damages arising from your use of the app."
+    "settingsTermsLiabilityBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app is provided \"as is\" and \"as available,\" without warranties of any kind, express or implied. To the fullest extent permitted by law, the developer shall not be liable for any indirect, incidental, or consequential damages arising from your use of the app."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La app se ofrece \"tal cual\" y \"según disponibilidad\", sin garantías de ningún tipo. En la máxima medida permitida por la ley, el desarrollador no será responsable de daños indirectos, incidentales o consecuentes derivados del uso de la app."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La app se ofrece \"tal cual\" y \"según disponibilidad\", sin garantías de ningún tipo. En la máxima medida permitida por la ley, el desarrollador no será responsable de daños indirectos, incidentales o consecuentes derivados del uso de la app."
           }
         }
       }
     },
-    "settingsTermsLiabilityTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Warranty and liability"
+    "settingsTermsLiabilityTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warranty and liability"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Garantía y responsabilidad"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Garantía y responsabilidad"
           }
         }
       }
     },
-    "settingsTermsNoticeBody": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "These terms may be updated from time to time. Continued use of the app after changes are published constitutes acceptance of the revised terms."
+    "settingsTermsNoticeBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "These terms may be updated from time to time. Continued use of the app after changes are published constitutes acceptance of the revised terms."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Estos términos pueden actualizarse periódicamente. El uso continuado de la app después de publicar cambios constituye la aceptación de los términos revisados."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estos términos pueden actualizarse periódicamente. El uso continuado de la app después de publicar cambios constituye la aceptación de los términos revisados."
           }
         }
       }
     },
-    "settingsTermsNoticeTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Changes to these terms"
+    "settingsTermsNoticeTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changes to these terms"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cambios a estos términos"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambios a estos términos"
           }
         }
       }
     },
-    "settingsTermsOfUse": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Terms of use"
+    "settingsTermsOfUse" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terms of use"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Términos de uso"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Términos de uso"
           }
         }
       }
     },
-    "settingsTermsResponsibilitiesBody": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The app is provided for personal, non-commercial use to help you tune stringed instruments with your device's microphone or by ear. You are responsible for using the app in a safe and appropriate manner."
+    "settingsTermsResponsibilitiesBody" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app is provided for personal, non-commercial use to help you tune stringed instruments with your device's microphone or by ear. You are responsible for using the app in a safe and appropriate manner."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La app se ofrece para uso personal y no comercial, para ayudarte a afinar instrumentos de cuerda con el micrófono del dispositivo o de oído. Eres responsable de usar la app de forma segura y adecuada."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La app se ofrece para uso personal y no comercial, para ayudarte a afinar instrumentos de cuerda con el micrófono del dispositivo o de oído. Eres responsable de usar la app de forma segura y adecuada."
           }
         }
       }
     },
-    "settingsTermsResponsibilitiesTitle": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Use of the app"
+    "settingsTermsResponsibilitiesTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use of the app"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Uso de la app"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uso de la app"
           }
         }
       }
     },
-    "settingsTermsTagline": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rules for using Guitar Tuner."
+    "settingsTermsTagline" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rules for using Guitar Tuner."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Normas para usar el afinador."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Normas para usar el afinador."
           }
         }
       }
     },
-    "settingsTheme": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Theme"
+    "settingsTheme" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Theme"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tema"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tema"
           }
         }
       }
     },
-    "settingsThemeDark": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dark"
+    "settingsThemeDark" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dark"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Oscuro"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oscuro"
           }
         }
       }
     },
-    "settingsThemeLight": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Light"
+    "settingsThemeLight" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Light"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Claro"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Claro"
           }
         }
       }
     },
-    "settingsThemeSystem": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "System default"
+    "settingsThemeSystem" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System default"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Predeterminado del sistema"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Predeterminado del sistema"
           }
         }
       }
     },
-    "tapAStringToHear": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tap a string to hear its note"
+    "tapAStringToHear" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap a string to hear its note"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toca una cuerda para escuchar su nota"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toca una cuerda para escuchar su nota"
           }
         }
       }
     },
-    "tuneDown": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tune down"
+    "tuneDown" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tune down"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Baja el tono"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Baja el tono"
           }
         }
       }
     },
-    "tuneUp": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tune up"
+    "tuneUp" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tune up"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sube el tono"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sube el tono"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }
