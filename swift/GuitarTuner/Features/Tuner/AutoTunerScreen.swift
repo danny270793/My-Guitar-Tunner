@@ -40,7 +40,17 @@ struct AutoTunerScreen: View {
         }
       }
     } else {
-      TunerMessage(symbol: "waveform", message: L("playANote"))
+      VStack(spacing: 18) {
+        Image(systemName: "waveform")
+          .font(.system(size: 56, weight: .medium))
+          .foregroundStyle(.tint)
+          .symbolEffect(.variableColor.iterative, isActive: true)
+          .accessibilityHidden(true)
+        Text(L("playANote"))
+          .font(.title3)
+          .multilineTextAlignment(.center)
+          .foregroundStyle(.secondary)
+      }
     }
   }
 }
@@ -56,15 +66,24 @@ private struct ReadingView: View {
         ? (L("tuneUp"), "arrow.up.circle.fill", .orange)
         : (L("tuneDown"), "arrow.down.circle.fill", .orange)
 
-    VStack(spacing: 24) {
-      NoteReadout(note: reading.noteName, frequency: reading.frequency, highlight: reading.isInTune)
-      CentsMeter(cents: reading.cents, inTune: reading.isInTune, label: label)
+    VStack(spacing: 22) {
+      ZStack {
+        // A soft glow behind the note, green when in tune.
+        Circle()
+          .fill(RadialGradient(colors: [color.opacity(0.28), .clear], center: .center, startRadius: 4, endRadius: 170))
+          .frame(width: 340, height: 340)
+          .allowsHitTesting(false)
+        VStack(spacing: 10) {
+          NoteReadout(note: reading.noteName, frequency: reading.frequency, highlight: reading.isInTune)
+          TunerDial(cents: reading.cents, inTune: reading.isInTune)
+        }
+      }
       Label(label, systemImage: symbol)
         .font(.title3.bold())
         .foregroundStyle(color)
         .padding(.horizontal, 20)
         .padding(.vertical, 10)
-        .background(color.opacity(0.18), in: .capsule)
+        .glassEffect(.regular.tint(color.opacity(0.35)), in: .capsule)
         .contentTransition(.interpolate)
     }
     .animation(.smooth(duration: 0.2), value: reading.isInTune)
