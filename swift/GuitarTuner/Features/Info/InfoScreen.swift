@@ -7,10 +7,15 @@ struct InfoScreen: View {
   let kind: InfoKind
 
   var body: some View {
+    if kind == .about {
+      AboutList()
+        .navigationTitle(title)
+        .navigationBarTitleDisplayMode(.large)
+    } else {
     ScrollView {
       VStack(alignment: .leading, spacing: 20) {
         switch kind {
-        case .about: AboutContent()
+        case .about: EmptyView()
         case .privacy:
           legal(
             tagline: "settingsPrivacyTagline",
@@ -29,6 +34,7 @@ struct InfoScreen: View {
     }
     .navigationTitle(title)
     .navigationBarTitleDisplayMode(.large)
+    }
   }
 
   private var title: String {
@@ -50,31 +56,42 @@ struct InfoScreen: View {
   }
 }
 
-private struct AboutContent: View {
+/// The About screen, laid out like the Wallet app's About: an icon header, a version row,
+/// feature rows, the data note, and the developer links.
+private struct AboutList: View {
   var body: some View {
-    VStack(spacing: 12) {
-      Image("AppIconImage")
-        .resizable()
-        .frame(width: 88, height: 88)
-        .clipShape(.rect(cornerRadius: 20, style: .continuous))
-        .accessibilityHidden(true)
-      Text(L("appTitle")).font(.title2.bold())
-      Text(L("settingsAboutTagline")).multilineTextAlignment(.center).foregroundStyle(.secondary)
-      Text("\(L("settingsAboutVersionLabel")) \(version)").font(.subheadline).foregroundStyle(.secondary)
+    List {
+      Section {
+        VStack(spacing: 10) {
+          Image("AppIconImage")
+            .resizable()
+            .frame(width: 84, height: 84)
+            .clipShape(.rect(cornerRadius: 19))
+            .accessibilityHidden(true)
+          Text(L("appTitle")).font(.title2.bold())
+          Text(L("settingsAboutTagline")).multilineTextAlignment(.center).foregroundStyle(.secondary)
+        }
+        .frame(maxWidth: .infinity)
+        .listRowBackground(Color.clear)
+      }
+      Section {
+        LabeledContent(L("settingsAboutVersionLabel"), value: version)
+      }
+      Section(L("settingsAboutFeaturesHeading")) {
+        Label(L("settingsAboutBulletAuto"), systemImage: "waveform")
+        Label(L("settingsAboutBulletManual"), systemImage: "hand.tap")
+        Label(L("settingsAboutBulletStrings"), systemImage: "music.note")
+      }
+      Section(L("settingsAboutDataHeading")) {
+        Text(L("settingsAboutDataBody"))
+      }
+      Section(L("settingsAboutDeveloperHeading")) {
+        Link(L("settingsAboutDeveloperGithub"), destination: URL(string: "https://github.com/danny270793")!)
+        Link(L("settingsAboutDeveloperWebsite"), destination: URL(string: "https://danny270793.github.io/")!)
+        Link(L("settingsAboutDeveloperYoutube"), destination: URL(string: "https://www.youtube.com/channel/UC5MAQWU2s2VESTXaUo-ysgg")!)
+        Link(L("settingsAboutDeveloperLinkedin"), destination: URL(string: "https://www.linkedin.com/in/danny270793/")!)
+      }
     }
-    .frame(maxWidth: .infinity)
-
-    VStack(alignment: .leading, spacing: 12) {
-      Text(L("settingsAboutFeaturesHeading")).font(.headline)
-      bullet("waveform", L("settingsAboutBulletAuto"))
-      bullet("hand.tap", L("settingsAboutBulletManual"))
-      bullet("music.note", L("settingsAboutBulletStrings"))
-    }
-    VStack(alignment: .leading, spacing: 6) {
-      Text(L("settingsAboutDataHeading")).font(.headline)
-      Text(L("settingsAboutDataBody")).foregroundStyle(.secondary)
-    }
-    DeveloperSection()
   }
 
   private var version: String {
@@ -82,56 +99,5 @@ private struct AboutContent: View {
     let short = info?["CFBundleShortVersionString"] as? String ?? ""
     let build = info?["CFBundleVersion"] as? String ?? ""
     return "\(short) (\(build))"
-  }
-
-  private func bullet(_ symbol: String, _ text: String) -> some View {
-    HStack(alignment: .firstTextBaseline, spacing: 12) {
-      Image(systemName: symbol).foregroundStyle(.tint).frame(width: 28)
-      Text(text).foregroundStyle(.secondary)
-    }
-  }
-}
-
-private struct DeveloperSection: View {
-  private let links: [(symbol: String, key: String, url: String)] = [
-    ("chevron.left.forwardslash.chevron.right", "settingsAboutDeveloperGithub", "https://github.com/danny270793"),
-    ("globe", "settingsAboutDeveloperWebsite", "https://danny270793.github.io/"),
-    ("play.rectangle", "settingsAboutDeveloperYoutube", "https://www.youtube.com/channel/UC5MAQWU2s2VESTXaUo-ysgg"),
-    ("briefcase", "settingsAboutDeveloperLinkedin", "https://www.linkedin.com/in/danny270793/"),
-  ]
-
-  var body: some View {
-    VStack(alignment: .leading, spacing: 16) {
-      Text(L("settingsAboutDeveloperHeading")).font(.headline)
-      HStack(spacing: 16) {
-        AsyncImage(url: URL(string: "https://github.com/danny270793.png?size=200")) { image in
-          image.resizable().scaledToFill()
-        } placeholder: {
-          Color.secondary.opacity(0.2)
-        }
-        .frame(width: 64, height: 64)
-        .clipShape(.circle)
-        .accessibilityHidden(true)
-        VStack(alignment: .leading, spacing: 2) {
-          Text("Danny Vaca").font(.headline)
-          if let mail = URL(string: "mailto:danny270793@icloud.com") {
-            Link("danny270793@icloud.com", destination: mail)
-          }
-        }
-      }
-      ForEach(links, id: \.key) { link in
-        if let url = URL(string: link.url) {
-          Link(destination: url) {
-            HStack(spacing: 16) {
-              Image(systemName: link.symbol).foregroundStyle(.tint).frame(width: 28)
-              VStack(alignment: .leading) {
-                Text(L(link.key)).foregroundStyle(.primary)
-                Text(link.url).font(.caption).foregroundStyle(.secondary).lineLimit(1)
-              }
-            }
-          }
-        }
-      }
-    }
   }
 }
